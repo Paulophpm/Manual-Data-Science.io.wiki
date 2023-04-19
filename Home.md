@@ -14,7 +14,7 @@ Esse Wiki tem como objetivo criar um projeto base para ser replicado em vários 
 
 </aside>
 
-## 3 - Data Wrangling/Munging
+## 3 Data Wrangling/Munging
 <aside>
 Data Wrangling (ou Data Munging) é o processo de limpeza, transformação e organização dos dados brutos para torná-los mais adequados para análise de dados. Isso pode incluir a remoção de dados ausentes, a correção de dados incorretos ou inconsistentes, a combinação de várias fontes de dados em um único conjunto de dados, entre outras tarefas de preparação de dados..
 </aside>
